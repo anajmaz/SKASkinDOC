@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>SKASkin Framework</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <h1>SKASkin</h1>
+            <p>UI Framework</p>
+        </div>
+        
+        <div class="search-container">
+            <div class="search-wrapper">
+                <span class="search-icon">🔍</span>
+                <input type="text" class="search-input" placeholder="Pesquisar documentação...">
+    
+            </div>
+            <div class="search-results"></div>
+        </div>
+        
+        <nav class="sidebar-nav">
+            <ul>
+                <li><a href="#introduction" class="active">Introdução</a></li>
+                <li><a href="#colors">Cores & Temas</a></li>
+                <li><a href="#typography">Tipografia</a></li>
+                <li><a href="#buttons">Botões</a></li>
+                <li><a href="#inputs">Campos de Texto</a></li>
+                <li><a href="#cards">Cards</a></li>
+                <li><a href="#dialogs">Diálogos</a></li>
+                <li><a href="#tabs">Abas</a></li>
+                <li><a href="#lists">Listas</a></li>
+                <li><a href="#tables">Tabelas</a></li>
+                <li><a href="#components">Componentes</a></li>
+                <li><a href="#getting-started">Começando</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <header class="content-header">
+            <h1>SKASkin Framework</h1>
+            <p>Um framework UI para Windows Forms, inspirado no Material Design</p>
+            <button class="theme-toggle" aria-label="Alternar tema">🌙</button>
+        </header>
+
+        <!-- Introduction Section -->
+        <section id="introduction" class="section">
+            <h2>Introdução</h2>
+            <p>SKASkin é um framework de interface de usuário completo para Windows Forms, otimizado para criar aplicações modernas, elegantes e de alta performance.</p>
+            <div class="card">
+                <h3>Características Principais</h3>
+                <ul>
+                    <li><strong>Tema Claro/Escuro</strong> - Suporte nativo para ambos os temas</li>
+                    <li><strong>Animações suaves</strong> - Ripple effects, transições e feedback visual</li>
+                    <li><strong>Componentes ricos</strong> - Mais de 30 controles personalizados</li>
+                    <li><strong>Alta performance</strong> - Double buffering e otimizações de renderização</li>
+                    <li><strong>Customizável</strong> - Cores, fontes e estilos totalmente ajustáveis</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Colors Section -->
+        <section id="colors" class="section">
+            <h2>Cores & Temas</h2>
+            <p>O SKASkin utiliza uma paleta de cores inspirada no Material Design com suporte nativo para temas claro e escuro.</p>
+            
+            <h3>Paleta Primária</h3>
+            <div class="color-grid">
+                <div class="color-item">
+                    <div class="color-swatch primary-900"></div>
+                    <span>Primary 900</span>
+                    <span class="color-code">#0A2647</span>
+                </div>
+                <div class="color-item">
+                    <div class="color-swatch primary-800"></div>
+                    <span>Primary 800</span>
+                    <span class="color-code">#1E3A5F</span>
+                </div>
+                <div class="color-item">
+                    <div class="color-swatch primary-700"></div>
+                    <span>Primary 700</span>
+                    <span class="color-code">#2C4E6E</span>
+                </div>
+                <div class="color-item">
+                    <div class="color-swatch primary-600"></div>
+                    <span>Primary 600</span>
+                    <span class="color-code">#3A627D</span>
+                </div>
+                <div class="color-item">
+                    <div class="color-swatch primary-500"></div>
+                    <span>Primary 500</span>
+                    <span class="color-code">#48768C</span>
+                </div>
+            </div>
+
+            <h3>Destaque (Accent)</h3>
+            <div class="color-grid">
+                <div class="color-item">
+                    <div class="color-swatch accent-500"></div>
+                    <span>Accent 500</span>
+                    <span class="color-code">#3B82F6</span>
+                </div>
+                <div class="color-item">
+                    <div class="color-swatch accent-400"></div>
+                    <span>Accent 400</span>
+                    <span class="color-code">#60A5FA</span>
+                </div>
+                <div class="color-item">
+                    <div class="color-swatch accent-300"></div>
+                    <span>Accent 300</span>
+                    <span class="color-code">#93C5FD</span>
+                </div>
+            </div>
+
+            <h3>Neutros</h3>
+            <div class="color-grid">
+                <div class="color-item">
+                    <div class="color-swatch gray-900"></div>
+                    <span>Gray 900</span>
+                    <span class="color-code">#111827</span>
+                </div>
+                <div class="color-item">
+                    <div class="color-swatch gray-700"></div>
+                    <span>Gray 700</span>
+                    <span class="color-code">#374151</span>
+                </div>
+                <div class="color-item">
+                    <div class="color-swatch gray-500"></div>
+                    <span>Gray 500</span>
+                    <span class="color-code">#6B7280</span>
+                </div>
+                <div class="color-item">
+                    <div class="color-swatch gray-300"></div>
+                    <span>Gray 300</span>
+                    <span class="color-code">#D1D5DB</span>
+                </div>
+                <div class="color-item">
+                    <div class="color-swatch gray-100"></div>
+                    <span>Gray 100</span>
+                    <span class="color-code">#F3F4F6</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Configuração de Tema</h3>
+                <pre><code>// Definir tema
+SKASkinManager.Instance.Theme = SKASkinManager.Themes.DARK;
+
+// Definir cores personalizadas
+SKASkinManager.Instance.ColorScheme = new ColorScheme
+{
+    PrimaryColor = Color.FromArgb(59, 130, 246),
+    AccentColor = Color.FromArgb(16, 185, 129)
+};</code></pre>
+                <button class="copy-btn" data-code="// Definir tema
+SKASkinManager.Instance.Theme = SKASkinManager.Themes.DARK;
+
+// Definir cores personalizadas
+SKASkinManager.Instance.ColorScheme = new ColorScheme
+{
+    PrimaryColor = Color.FromArgb(59, 130, 246),
+    AccentColor = Color.FromArgb(16, 185, 129)
+};">Copiar código</button>
+            </div>
+        </section>
+
+        <!-- Typography Section -->
+        <section id="typography" class="section">
+            <h2>Tipografia</h2>
+            <p>SKASkin utiliza a fonte Roboto, otimizada para interfaces modernas com diferentes pesos e tamanhos.</p>
+            
+            <div class="card">
+                <h3>Hierarquia de Texto</h3>
+                <div class="typography-demo">
+                    <div class="typo-item">
+                        <span class="typo-label">H1 - Headline 1</span>
+                        <h1 class="demo-h1">The quick brown fox</h1>
+                    </div>
+                    <div class="typo-item">
+                        <span class="typo-label">H2 - Headline 2</span>
+                        <h2 class="demo-h2">The quick brown fox</h2>
+                    </div>
+                    <div class="typo-item">
+                        <span class="typo-label">H3 - Headline 3</span>
+                        <h3 class="demo-h3">The quick brown fox</h3>
+                    </div>
+                    <div class="typo-item">
+                        <span class="typo-label">H4 - Headline 4</span>
+                        <h4 class="demo-h4">The quick brown fox</h4>
+                    </div>
+                    <div class="typo-item">
+                        <span class="typo-label">Body 1 - Regular</span>
+                        <p class="demo-body1">The quick brown fox jumps over the lazy dog.</p>
+                    </div>
+                    <div class="typo-item">
+                        <span class="typo-label">Body 2 - Medium</span>
+                        <p class="demo-body2">The quick brown fox jumps over the lazy dog.</p>
+                    </div>
+                    <div class="typo-item">
+                        <span class="typo-label">Caption - Small</span>
+                        <p class="demo-caption">The quick brown fox jumps over the lazy dog.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Buttons Section -->
+        <section id="buttons" class="section">
+            <h2>Botões</h2>
+            <p>Três tipos principais de botões seguindo as diretrizes do Material Design.</p>
+            
+            <div class="demo-container">
+                <h3>Tipos de Botão</h3>
+                <div class="button-group">
+                    <button class="btn btn-primary">Contained</button>
+                    <button class="btn btn-outline">Outlined</button>
+                    <button class="btn btn-text">Text Button</button>
+                </div>
+                
+                <h3>Botões com Ícone</h3>
+                <div class="button-group">
+                    <button class="btn btn-primary btn-icon">
+                        <span class="icon">✏️</span> Editar
+                    </button>
+                    <button class="btn btn-primary btn-icon">
+                        <span class="icon">🗑️</span> Excluir
+                    </button>
+                    <button class="btn btn-outline btn-icon">
+                        <span class="icon">➕</span> Adicionar
+                    </button>
+                </div>
+                
+                <h3>Estados</h3>
+                <div class="button-group">
+                    <button class="btn btn-primary">Normal</button>
+                    <button class="btn btn-primary hover-demo">Hover</button>
+                    <button class="btn btn-primary" disabled>Disabled</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Input Fields Section -->
+        <section id="inputs" class="section">
+            <h2>Campos de Texto</h2>
+            <p>Campos de texto modernos com hint animado, ícones e estados de erro.</p>
+            
+            <div class="demo-container">
+                <div class="form-group">
+                    <label class="input-label">Campo Padrão</label>
+                    <div class="input-wrapper">
+                        <input type="text" class="input-field" placeholder="Digite algo...">
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label class="input-label">Com Hint Flutuante</label>
+                    <div class="input-wrapper floating">
+                        <input type="text" class="input-field" placeholder=" ">
+                        <label class="floating-label">Seu nome</label>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label class="input-label">Com Ícone</label>
+                    <div class="input-wrapper icon-left">
+                        <span class="input-icon">🔍</span>
+                        <input type="text" class="input-field" placeholder="Pesquisar...">
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label class="input-label">Estado de Erro</label>
+                    <div class="input-wrapper error">
+                        <input type="text" class="input-field error" value="Texto inválido">
+                        <span class="error-message">Campo obrigatório</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cards Section -->
+        <section id="cards" class="section">
+            <h2>Cards</h2>
+            <p>Cards com sombra, bordas arredondadas e opções de expansão.</p>
+            
+            <div class="card-grid">
+                <div class="demo-card">
+                    <h3>Título do Card</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt.</p>
+                    <div class="card-actions">
+                        <button class="btn btn-text">Ação 1</button>
+                        <button class="btn btn-text">Ação 2</button>
+                    </div>
+                </div>
+                <div class="demo-card">
+                    <h3>Card com Imagem</h3>
+                    <div class="card-image-placeholder"></div>
+                    <p>Exemplo de card com imagem no topo.</p>
+                    <button class="btn btn-outline">Ver mais</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dialogs Section -->
+        <section id="dialogs" class="section">
+            <h2>Diálogos</h2>
+            <p>Diálogos modais com opções de confirmação, alerta e escolha.</p>
+            
+            <div class="demo-container">
+                <div class="button-group">
+                    <button class="btn btn-primary" id="showAlertBtn">Abrir Diálogo</button>
+                    <button class="btn btn-outline" id="showConfirmBtn">Diálogo de Confirmação</button>
+                </div>
+                <div class="dialog-demo">
+                    <div class="dialog-card">
+                        <div class="dialog-header">
+                            <h3>Título do Diálogo</h3>
+                        </div>
+                        <div class="dialog-content">
+                            <p>Conteúdo do diálogo. Aqui você pode colocar qualquer mensagem ou informação.</p>
+                        </div>
+                        <div class="dialog-actions">
+                            <button class="btn btn-text dialog-cancel">Cancelar</button>
+                            <button class="btn btn-primary dialog-confirm">Confirmar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tabs Section -->
+        <section id="tabs" class="section">
+            <h2>Abas</h2>
+            <p>Navegação por abas com indicador animado e suporte a ícones.</p>
+            
+            <div class="demo-container">
+                <div class="tabs">
+                    <div class="tab active">Primeira Aba</div>
+                    <div class="tab">Segunda Aba</div>
+                    <div class="tab">Terceira Aba</div>
+                    <div class="tab-indicator"></div>
+                </div>
+                <div class="tab-content">
+                    <p>Selecione uma aba acima para ver o conteúdo dinâmico.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lists Section -->
+        <section id="lists" class="section">
+            <h2>Listas</h2>
+            <p>Listas modernas com itens selecionáveis, hover effects e ícones.</p>
+            
+            <div class="demo-container">
+                <div class="list-demo">
+                    <div class="list-item">
+                        <div class="list-item-icon">📄</div>
+                        <div class="list-item-content">
+                            <div class="list-item-title">Documento 1</div>
+                            <div class="list-item-subtitle">Última modificação: hoje</div>
+                        </div>
+                    </div>
+                    <div class="list-item">
+                        <div class="list-item-icon">📁</div>
+                        <div class="list-item-content">
+                            <div class="list-item-title">Pasta de Trabalho</div>
+                            <div class="list-item-subtitle">12 arquivos</div>
+                        </div>
+                    </div>
+                    <div class="list-item">
+                        <div class="list-item-icon">🖼️</div>
+                        <div class="list-item-content">
+                            <div class="list-item-title">Imagem.png</div>
+                            <div class="list-item-subtitle">2.5 MB</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tables Section -->
+        <section id="tables" class="section">
+            <h2>Tabelas</h2>
+            <p>Grids de dados com suporte a seleção, ordenação e agrupamento.</p>
+            
+            <div class="demo-container">
+                <div class="table-wrapper">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Nome</th>
+                                <th>Cargo</th>
+                                <th>Status</th>
+                                <th>Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>João Silva</td>
+                                <td>Desenvolvedor</td>
+                                <td><span class="status-badge active">Ativo</span></td>
+                                <td><button class="btn-icon-small">✏️</button></td>
+                            </tr>
+                            <tr>
+                                <td>Maria Santos</td>
+                                <td>Designer</td>
+                                <td><span class="status-badge active">Ativo</span></td>
+                                <td><button class="btn-icon-small">✏️</button></td>
+                            </tr>
+                            <tr>
+                                <td>Pedro Costa</td>
+                                <td>Analista</td>
+                                <td><span class="status-badge inactive">Inativo</span></td>
+                                <td><button class="btn-icon-small">✏️</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Components Section -->
+        <section id="components" class="section">
+            <h2>Componentes</h2>
+            <p>Lista completa de controles disponíveis no framework SKASkin.</p>
+            
+            <div class="components-grid">
+                <div class="component-category">
+                    <h3>Contêineres</h3>
+                    <ul>
+                        <li>SKACard</li>
+                        <li>SKAGroupBox</li>
+                        <li>SKAExpansionPanel</li>
+                        <li>SKADrawer</li>
+                    </ul>
+                </div>
+                <div class="component-category">
+                    <h3>Entrada de Dados</h3>
+                    <ul>
+                        <li>SKATextBox / SKATextBox2</li>
+                        <li>SKAMaskedTextBox</li>
+                        <li>SKAMultiLineTextBox</li>
+                        <li>SKANumericBox</li>
+                        <li>SKACalendar</li>
+                    </ul>
+                </div>
+                <div class="component-category">
+                    <h3>Seleção</h3>
+                    <ul>
+                        <li>SKACheckbox</li>
+                        <li>SKARadioButton</li>
+                        <li>SKASwitch</li>
+                        <li>SKAComboBox</li>
+                        <li>SKAListBox</li>
+                    </ul>
+                </div>
+                <div class="component-category">
+                    <h3>Feedback</h3>
+                    <ul>
+                        <li>SKAProgressBar</li>
+                        <li>SKASlider</li>
+                        <li>SKASnackBar</li>
+                        <li>SKADialog</li>
+                        <li>SKAMessageBox</li>
+                    </ul>
+                </div>
+                <div class="component-category">
+                    <h3>Navegação</h3>
+                    <ul>
+                        <li>SKATabControl</li>
+                        <li>SKATabSelector</li>
+                        <li>SKADrawer</li>
+                        <li>SKAContextMenuStrip</li>
+                    </ul>
+                </div>
+                <div class="component-category">
+                    <h3>Visualização</h3>
+                    <ul>
+                        <li>SKADataGrid</li>
+                        <li>SKAListView</li>
+                        <li>SKALabel</li>
+                        <li>SKADivider</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Getting Started Section -->
+        <section id="getting-started" class="section">
+            <h2>Começando</h2>
+            <p>Guia rápido para começar a usar o framework SKASkin em seu projeto.</p>
+            
+            <div class="card">
+                <h3>1. Adicionar Referências</h3>
+                <pre><code>// Adicione as referências ao seu projeto
+using SKASkin;
+using SKASkin.Controls;
+using SKASkin.Animations;</code></pre>
+                <button class="copy-btn" data-code="// Adicione as referências ao seu projeto
+using SKASkin;
+using SKASkin.Controls;
+using SKASkin.Animations;">Copiar código</button>
+            </div>
+            
+            <div class="card">
+                <h3>2. Inicializar o Manager</h3>
+                <pre><code>// No evento Load do formulário principal
+private void MainForm_Load(object sender, EventArgs e)
+{
+    // Configurar tema
+    SKASkinManager.Instance.Theme = SKASkinManager.Themes.LIGHT;
+    
+    // Configurar cores (opcional)
+    SKASkinManager.Instance.ColorScheme = new ColorScheme
+    {
+        PrimaryColor = Color.FromArgb(59, 130, 246),
+        AccentColor = Color.FromArgb(16, 185, 129)
+    };
+}</code></pre>
+                <button class="copy-btn" data-code="// No evento Load do formulário principal
+private void MainForm_Load(object sender, EventArgs e)
+{
+    // Configurar tema
+    SKASkinManager.Instance.Theme = SKASkinManager.Themes.LIGHT;
+    
+    // Configurar cores (opcional)
+    SKASkinManager.Instance.ColorScheme = new ColorScheme
+    {
+        PrimaryColor = Color.FromArgb(59, 130, 246),
+        AccentColor = Color.FromArgb(16, 185, 129)
+    };
+}">Copiar código</button>
+            </div>
+            
+            <div class="card">
+                <h3>3. Criar um Form SKA</h3>
+                <pre><code>// Herdar de SKAForm
+public partial class MeuForm : SKAForm
+{
+    public MeuForm()
+    {
+        InitializeComponent();
+        
+        // Configurar estilo do form
+        this.FormStyle = SKAForm.FormStyles.ActionBar_40;
+        this.Sizable = true;
+        
+        // Adicionar controles
+        var button = new SKAButton();
+        button.Text = "Clique aqui";
+        button.Type = SKAButton.SKAButtonType.PrimaryContained;
+        
+        this.Controls.Add(button);
+    }
+}</code></pre>
+                <button class="copy-btn" data-code="// Herdar de SKAForm
+public partial class MeuForm : SKAForm
+{
+    public MeuForm()
+    {
+        InitializeComponent();
+        
+        // Configurar estilo do form
+        this.FormStyle = SKAForm.FormStyles.ActionBar_40;
+        this.Sizable = true;
+        
+        // Adicionar controles
+        var button = new SKAButton();
+        button.Text = \"Clique aqui\";
+        button.Type = SKAButton.SKAButtonType.PrimaryContained;
+        
+        this.Controls.Add(button);
+    }
+}">Copiar código</button>
+            </div>
+            
+            <div class="card">
+                <h3>4. Exemplo Completo</h3>
+                <pre><code>public partial class ExemploForm : SKAForm
+{
+    private SKATextBox2 txtNome;
+    private SKAButton btnSalvar;
+    private SKALabel lblResultado;
+    
+    public ExemploForm()
+    {
+        InitializeComponent();
+        ConfigurarControles();
+    }
+    
+    private void ConfigurarControles()
+    {
+        // Campo de texto com hint
+        txtNome = new SKATextBox2
+        {
+            Hint = "Digite seu nome",
+            UseTallSize = true,
+            Location = new Point(20, 100),
+            Width = 300
+        };
+        
+        // Botão
+        btnSalvar = new SKAButton
+        {
+            Text = "SALVAR",
+            Type = SKAButton.SKAButtonType.PrimaryContained,
+            Location = new Point(20, 150),
+            Width = 120
+        };
+        btnSalvar.Click += BtnSalvar_Click;
+        
+        // Label
+        lblResultado = new SKALabel
+        {
+            Location = new Point(20, 200),
+            AutoSize = true
+        };
+        
+        Controls.Add(txtNome);
+        Controls.Add(btnSalvar);
+        Controls.Add(lblResultado);
+    }
+    
+    private void BtnSalvar_Click(object sender, EventArgs e)
+    {
+        lblResultado.Text = $"Olá, {txtNome.Text}!";
+    }
+}</code></pre>
+                <button class="copy-btn" data-code="public partial class ExemploForm : SKAForm
+{
+    private SKATextBox2 txtNome;
+    private SKAButton btnSalvar;
+    private SKALabel lblResultado;
+    
+    public ExemploForm()
+    {
+        InitializeComponent();
+        ConfigurarControles();
+    }
+    
+    private void ConfigurarControles()
+    {
+        txtNome = new SKATextBox2
+        {
+            Hint = \"Digite seu nome\",
+            UseTallSize = true,
+            Location = new Point(20, 100),
+            Width = 300
+        };
+        
+        btnSalvar = new SKAButton
+        {
+            Text = \"SALVAR\",
+            Type = SKAButton.SKAButtonType.PrimaryContained,
+            Location = new Point(20, 150),
+            Width = 120
+        };
+        btnSalvar.Click += BtnSalvar_Click;
+        
+        lblResultado = new SKALabel
+        {
+            Location = new Point(20, 200),
+            AutoSize = true
+        };
+        
+        Controls.Add(txtNome);
+        Controls.Add(btnSalvar);
+        Controls.Add(lblResultado);
+    }
+    
+    private void BtnSalvar_Click(object sender, EventArgs e)
+    {
+        lblResultado.Text = $\"Olá, {txtNome.Text}!\";
+    }
+}">Copiar código</button>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>SKASkin Framework</p>
+         
+        </footer>
+    </main>
+
+    <!-- Modal Container -->
+    <div class="modal-overlay"></div>
+    <div class="modal">
+        <div class="modal-header">
+            <h3 class="modal-title"></h3>
+            <button class="modal-close">&times;</button>
+        </div>
+        <div class="modal-content"></div>
+        <div class="modal-footer">
+            <button class="btn btn-text modal-cancel">Cancelar</button>
+            <button class="btn btn-primary modal-confirm">Confirmar</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
